@@ -83,8 +83,8 @@ credentials.csv has the attributes from the researchers.csv-file AND 'login'&'pa
 - The users cannot login again after the following command is run 'docker-compose down' 
 - The Accounts are still there, but the /etc/passwd has been replaced by a new /etc/passwd
  
- 
- 
+************
+## Fixing the problem with 'docker-compose down' 
  Migrate
- ************
+
  
