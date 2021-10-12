@@ -79,7 +79,7 @@ credentials.csv has the attributes from the researchers.csv-file AND 'login'&'pa
 
 4. controlling the users, login to domain:8787 
 
-# The users cannot login again after the following command is run 'docker-compose down' 
+# The users cannot login again after 'docker-compose down' 
 - The users cannot login again after the following command is run 'docker-compose down' 
 - The Accounts are still there, but the /etc/passwd has been replaced by a new /etc/passwd
  
